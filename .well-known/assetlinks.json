@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.leejeongsoo033.nomubi",
+        "sha256_cert_fingerprints": ["19:C9:AF:62:FB:B4:12:CD:AE:54:0C:B0:B3:8A:A3:4E:6A:C9:AA:E1:87:1F:A0:2D:B9:EB:B2:18:F0:E5:F9:F1"]
+      }
+    }]
